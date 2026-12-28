@@ -1,114 +1,70 @@
-<img src="./assets/scenes/hero.webp" align="left" width="288" height="216" alt="Dea waving in her room" />
+<h1>Nagy István Bence</h1>
 
-<h1>Dea <sub><sub><samp>· Nagy István Bence</samp></sub></sub></h1>
+<samp>COMPUTER ENGINEERING · ÓBUDA UNIVERSITY · BIOTECH RESEARCH LAB · BUDAPEST</samp>
 
-<samp>COMPUTER ENGINEERING · ÓBUDA UNIVERSITY</samp>
+I build software people can actually run: research instruments for VR labs, AI tools that work on your own machine, and websites.
 
-Research software, mostly: the tools between a person in a VR headset and the data a lab can publish. On the side I build the things I wish existed for free.
-
-<samp><a href="https://www.linkedin.com/in/nagy-istv%C3%A1n-bence-54b2681b0/">LINKEDIN ↗</a> · <a href="https://deawebdesign.netlify.app/">DESIGN PORTFOLIO ↗</a> · BIOTECH LAB · BUDAPEST</samp>
-
-<br clear="left" />
-
-<img src="./assets/divider.svg" width="100%" alt="" />
+<samp><a href="https://www.linkedin.com/in/nagy-istv%C3%A1n-bence-54b2681b0/">LINKEDIN ↗</a> · <a href="https://deawebdesign.netlify.app/">WEB DESIGN PORTFOLIO ↗</a></samp>
 
 ## <samp>SELECTED WORK</samp>
 
-<a href="https://github.com/Deatron01/VRTelemetry"><img src="./assets/scenes/vrtelemetry.webp" align="left" width="288" height="216" alt="Dea adjusting her glasses next to a desk with two monitors" /></a>
-
-### <a href="https://github.com/Deatron01/VRTelemetry">VRTelemetry</a>
-
-<samp>PYTHON · TYPESCRIPT · ELECTRON</samp>
-
-A research instrument for VR studies. Records eye tracking, pose, physiology and hardware state to Parquet at headset rate, scores SSQ / NASA-TLX, and keeps recording when the lab network drops.
-
-<sub><samp><a href="https://github.com/Deatron01/VRTelemetry">REPO ↗</a> · <a href="https://github.com/Deatron01/vrtelemetry-plugin-biosensor">BIOSENSOR PLUGIN ↗</a> · <a href="https://github.com/Deatron01/vrtelemetry-plugin-ros-unity-bridge">ROS / UNITY PLUGIN ↗</a></samp></sub>
-
-<br clear="both" /><br />
-
-<a href="https://github.com/Deatron01/vr-robot-bridge"><img src="./assets/scenes/robot_bridge.webp" align="right" width="288" height="216" alt="Dea tinkering with a gadget beside a claw machine" /></a>
-
-### <a href="https://github.com/Deatron01/vr-robot-bridge">vr-robot-bridge</a>
-
-<samp>C# · PYTHON · ROS · UNITY</samp>
-
-Streams live headset and controller poses into a Gazebo / MoveIt robot hand and mirrors it in a Unity XR scene. OpenXR → REP-103 → Unity coordinate conversion, covered by tests.
-
-<sub><samp><a href="https://github.com/Deatron01/vr-robot-bridge">REPO ↗</a></samp></sub>
-
-<br clear="both" /><br />
-
-<a href="https://github.com/Deatron01/Project-Mimir"><img src="./assets/scenes/mimir.webp" align="left" width="288" height="216" alt="Dea studying a book in front of her bookcase" /></a>
-
-### <a href="https://github.com/Deatron01/Project-Mimir">Project Mimir</a>
-
-<samp>FASTAPI · NODE · POSTGRES · RAG</samp>
-
-Documents in, exam questions out. Semantic chunking and RAG over a vector store, JSON-schema guards against hallucination, and Moodle XML / PDF export.
-
-<sub><samp><a href="https://github.com/Deatron01/Project-Mimir">REPO ↗</a> · <a href="https://mimir-ai.hu/">MIMIR-AI.HU ↗</a></samp></sub>
-
-<br clear="both" /><br />
-
-<a href="https://github.com/Deatron01/TinyTribe"><img src="./assets/scenes/tinytribe.webp" align="right" width="288" height="216" alt="Dea playing a handheld game in front of the TV" /></a>
-
-### <a href="https://github.com/Deatron01/TinyTribe">TinyTribe</a>
-
-<samp>UNITY 6 · C# · PYTORCH · ONNX</samp>
-
-A village survival sim whose villagers are trained, not scripted. A CNN + LSTM policy learns by imitation, DAgger and PPO in a deterministic C# simulator, then plays in-game through ONNX.
-
-<sub><samp><a href="https://github.com/Deatron01/TinyTribe">REPO ↗</a></samp></sub>
-
-<br clear="both" /><br />
-
-<a href="https://github.com/Deatron01/AIWorkGroup"><img src="./assets/scenes/aiworkgroup.webp" align="left" width="288" height="216" alt="Dea dancing with BMO next to her PC" /></a>
-
-### <a href="https://github.com/Deatron01/AIWorkGroup">AIWorkGroup</a>
-
-<samp>PYTHON · DOCKER · OLLAMA</samp>
-
-A fully local multi-agent software foundry. Boss, designer, worker, tester and integrator agents coordinate over an event bus, with human checkpoints and a live dashboard.
-
-<sub><samp><a href="https://github.com/Deatron01/AIWorkGroup">REPO ↗</a></samp></sub>
-
-<br clear="both" /><br />
-
-<a href="https://github.com/Deatron01/FreeTex"><img src="./assets/scenes/freetex.webp" align="right" width="288" height="216" alt="Dea writing in her journal by a lamp" /></a>
-
-### <a href="https://github.com/Deatron01/FreeTex">FreeTex</a>
-
-<samp>JAVASCRIPT · CODEMIRROR 6 · ELECTRON</samp>
-
-Why pay to compile LaTeX? An Overleaf-style editor for the browser or desktop, with its own compile server, local-first projects and BibTeX-aware autocompletion.
-
-<sub><samp><a href="https://github.com/Deatron01/FreeTex">REPO ↗</a> · <a href="https://github.com/Deatron01/FreeTex/releases/latest">DOWNLOAD ↗</a></samp></sub>
-
-<br clear="both" /><br />
-
-## <samp>SMALL TOOLS</samp>
-
 <table>
   <tr>
-    <td align="center" width="25%"><a href="https://github.com/Deatron01/PhoneMirror"><img src="./assets/scenes/phonemirror.webp" width="156" height="192" alt="Dea scrolling her phone" /></a><br /><a href="https://github.com/Deatron01/PhoneMirror"><b>PhoneMirror</b></a><br /><sub>Self-hosted phone mirroring.</sub></td>
-    <td align="center" width="25%"><a href="https://github.com/Deatron01/AdBlocker"><img src="./assets/scenes/adblocker.webp" width="156" height="192" alt="Dea shaking her head no" /></a><br /><a href="https://github.com/Deatron01/AdBlocker"><b>AdBlocker</b></a><br /><sub>Blocks ads. Collects nothing.</sub></td>
-    <td align="center" width="25%"><a href="https://github.com/Deatron01/Photoshop"><img src="./assets/scenes/photoshop.webp" width="156" height="192" alt="Dea taking a photo" /></a><br /><a href="https://github.com/Deatron01/Photoshop"><b>Photoshop</b></a><br /><sub>A WPF image editor.</sub></td>
-    <td align="center" width="25%"><a href="https://github.com/Deatron01/ZizgoKereso"><img src="./assets/scenes/zizgo.webp" width="156" height="192" alt="Dea looking around" /></a><br /><a href="https://github.com/Deatron01/ZizgoKereso"><b>ZizgoKereso</b></a><br /><sub>Where's Zizgő?</sub></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Deatron01/VRTelemetry"><img src="./assets/work/vrtelemetry.webp" width="100%" alt="VRTelemetry's research studio, with its session, analysis and engineering tools in the sidebar" /></a>
+      <h3><a href="https://github.com/Deatron01/VRTelemetry">VRTelemetry</a></h3>
+      <sub><samp>PYTHON · TYPESCRIPT · ELECTRON</samp></sub><br /><br />
+      A research instrument for VR studies. Records eye tracking, pose, physiology and hardware state at headset rate, and keeps recording when the lab network drops.<br /><br />
+      <sub><samp><a href="https://github.com/Deatron01/VRTelemetry/releases/latest">DOWNLOAD ↗</a> · <a href="https://github.com/Deatron01/vrtelemetry-plugin-biosensor">BIOSENSORS ↗</a> · <a href="https://github.com/Deatron01/vrtelemetry-plugin-ros-unity-bridge">ROS / UNITY ↗</a></samp></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Deatron01/Project-Mimir"><img src="./assets/work/mimir.webp" width="100%" alt="Mimir's three steps: make a class, add documents, create tests" /></a>
+      <h3><a href="https://github.com/Deatron01/Project-Mimir">Project Mimir</a></h3>
+      <sub><samp>FASTAPI · NODE · POSTGRES · RAG</samp></sub><br /><br />
+      Documents in, exam questions out. Runs on local language models, keeps questions tied to the source text, and exports to Moodle or PDF. First place at the university's student research conference (TDK) in 2026, with two co-authors.<br /><br />
+      <sub><samp><a href="https://mimir-ai.hu/">MIMIR-AI.HU ↗</a></samp></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Deatron01/vr-robot-bridge"><img src="./assets/work/vr-robot-bridge.webp" width="100%" alt="A surgical robot arm model loaded in the Unity scene" /></a>
+      <h3><a href="https://github.com/Deatron01/vr-robot-bridge">vr-robot-bridge</a></h3>
+      <sub><samp>C# · PYTHON · ROS · UNITY</samp></sub><br /><br />
+      Streams live headset and controller poses into a Gazebo / MoveIt robot hand and mirrors it in a Unity XR scene. The coordinate conversion is covered by tests.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Deatron01/TinyTribe"><img src="./assets/work/tinytribe.webp" width="100%" alt="TinyTribe villagers cooking by a campfire next to a river, with their stats in side panels" /></a>
+      <h3><a href="https://github.com/Deatron01/TinyTribe">TinyTribe</a></h3>
+      <sub><samp>UNITY 6 · C# · PYTORCH · ONNX</samp></sub><br /><br />
+      A village survival sim whose villagers are trained, not scripted. The policy learns by imitation and reinforcement in a C# simulator, then plays in the game.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Deatron01/FreeTex"><img src="./assets/work/freetex.webp" width="100%" alt="FreeTex with LaTeX source on the left and the compiled PDF on the right" /></a>
+      <h3><a href="https://github.com/Deatron01/FreeTex">FreeTex</a></h3>
+      <sub><samp>JAVASCRIPT · CODEMIRROR 6 · ELECTRON</samp></sub><br /><br />
+      Why pay to compile LaTeX? An Overleaf-style editor for the browser or desktop that keeps your projects on your own computer.<br /><br />
+      <sub><samp><a href="https://github.com/Deatron01/FreeTex/releases/latest">DOWNLOAD ↗</a></samp></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Deatron01/Erika-konyhaja"><img src="./assets/work/erika-konyhaja.webp" width="100%" alt="The home page of Erika Konyhája, a Hungarian recipe site" /></a>
+      <h3><a href="https://github.com/Deatron01/Erika-konyhaja">Erika Konyhája</a></h3>
+      <sub><samp>REACT · TAILWIND · VITE</samp></sub><br /><br />
+      A recipe site for home cooking from Transcarpathia, with videos, a step-by-step cook mode and an admin area.<br /><br />
+      <sub><samp><a href="https://erika-konyhaja.hu">ERIKA-KONYHAJA.HU ↗</a> · <a href="https://deawebdesign.netlify.app/">MORE WEB DESIGN ↗</a></samp></sub>
+    </td>
   </tr>
 </table>
 
+## <samp>ALSO</samp>
+
+- **[PlantDoc](https://github.com/Deatron01/PlantDoc)**: names a plant disease from a leaf photo, on a model small enough for a phone
+- **[Brain MRI classification](https://github.com/Deatron01/brain-mri-classical-ml)**: sorts brain scans into four classes with classical machine learning, no deep learning
+- **[AIWorkGroup](https://github.com/Deatron01/AIWorkGroup)**: a team of local AI agents that plans, writes and tests code, with human checkpoints
+- **[AdBlocker](https://github.com/Deatron01/AdBlocker)**: a Chrome extension that blocks ads and collects nothing
+- **[PhoneMirror](https://github.com/Deatron01/PhoneMirror)**: free, self-hosted phone mirroring for any device
+
 ## <samp>STACK</samp>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,cs,ts,js,cpp,latex,unity,ros,blender,electron,fastapi,postgres,docker,linux&perline=14&theme=light" /><img src="https://skillicons.dev/icons?i=python,cs,ts,js,cpp,latex,unity,ros,blender,electron,fastapi,postgres,docker,linux&perline=14&theme=dark" height="40" alt="Python · C# · TypeScript · JavaScript · C++ · LaTeX · Unity · ROS · Blender · Electron · FastAPI · PostgreSQL · Docker · Linux" /></picture>
-
-## <samp>DEA, RIGHT NOW</samp>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Deatron01/Deatron01/dea-output/dea.webp" width="100%" alt="What Dea is doing right now in her pixel-art home, redrawn through the day" />
-</p>
-
-<p align="center"><sub><samp>BUDAPEST TIME · ASLEEP 00:00–06:00</samp></sub></p>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<p align="center"><sub><i>Little chaos in a quiet mind.</i></sub></p>
+<img src="https://skillicons.dev/icons?i=python,cs,ts,js,react,unity,ros,pytorch,fastapi,nodejs,postgres,docker,electron,linux&perline=14&theme=dark" height="40" alt="Python · C# · TypeScript · JavaScript · React · Unity · ROS · PyTorch · FastAPI · Node.js · PostgreSQL · Docker · Electron · Linux" />
